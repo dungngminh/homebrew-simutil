@@ -1,6 +1,6 @@
 cask "simutil-desktop" do
-  version "0.7.0"
-  sha256 "5f172d2de9302b41db091526b586100214c572a3d49ddae7fc5ff643505a7471"
+  version "0.7.1"
+  sha256 "67c594623e3d42895c2d2a0ca54fcb20d1f495665101516f07505a0b30910e09"
 
   url "https://github.com/dungngminh/simutil/releases/download/app-v#{version}/SimUtil-macos.dmg"
   name "SimUtil"
